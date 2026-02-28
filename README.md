@@ -1,4 +1,4 @@
-# ABP6 
+# ABP6 BOOKLIST SPA - gestor de libros interactiva Vue.js 
 Bárbara Canario Lorca
 
 ## Paso a paso
@@ -20,4 +20,4 @@ Se crea una pagina para enlistar una serie de libros utilizando las directivas v
 
 Capturamos eventos para que el administrador pueda agregar o eliminar libros y poder ver sus detalles.
 
-Se crearon rutas como las de home, login, books etc. 
+Se crearon rutas como las de home, login, books con el objetivo de crear una página SPA.
